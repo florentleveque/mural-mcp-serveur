@@ -53,7 +53,7 @@
     "zod": "^4.0.14"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.14",
+    "@biomejs/biome": "2.6.9",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/exec": "^7.1.0",
@@ -65,7 +65,7 @@
     "@stryker-mutator/vitest-runner": "^10.0.0",
     "@types/express": "^5.0.6",
     "@types/node": "~24.19.0",
-    "@types/oidc-provider": "~9.12.1",
+    "@types/oidc-provider": "~9.15.0",
     "@vitest/coverage-v8": "^5.0.2",
     "conventional-changelog-conventionalcommits": "^8.0.0",
     "lefthook": "^2.1.15",
